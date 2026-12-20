@@ -268,7 +268,7 @@ r_MI = μ·I_NCE(s; a) - ν·I_L1Out(s; a|B-)
 
 ## 许可证
 
-MIT License
+[MITNC-1.0](./LICENSE)
 
 ---
 

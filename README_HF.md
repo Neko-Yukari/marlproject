@@ -59,4 +59,4 @@ If you use this code, please cite the original ExplabOff paper:
 
 ## License
 
-MIT
+[MITNC-1.0](./LICENSE)
