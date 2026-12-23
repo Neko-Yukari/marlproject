@@ -1,4 +1,14 @@
+---
+license: other
+license_name: mitnc-1.0
+license_link: LICENSE
+---
+
 # MARL Edge Computing Task Offloading
+
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+<!-- no-claude-badge:end -->
 
 This repository contains a modular implementation of multi-agent reinforcement learning (MARL) algorithms for task offloading in mobile edge computing (MEC).
 
